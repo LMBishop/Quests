@@ -17,11 +17,11 @@ import org.bukkit.event.EventPriority;
 import java.util.List;
 import java.util.UUID;
 
-public final class BedWars1058WinTask extends BukkitTaskType {
+public final class BedWars1058WinTaskType extends BukkitTaskType {
 
     private final BukkitQuestsPlugin plugin;
 
-    public BedWars1058WinTask(BukkitQuestsPlugin plugin) {
+    public BedWars1058WinTaskType(BukkitQuestsPlugin plugin) {
         super("bedwars1058_win", TaskUtils.TASK_ATTRIBUTION_STRING, "Win a game of BedWars in BedWars1058.");
         this.plugin = plugin;
 

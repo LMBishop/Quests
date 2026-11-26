@@ -16,11 +16,11 @@ import org.bukkit.event.EventPriority;
 
 import java.math.BigDecimal;
 
-public final class SuperiorSkyblockWorthType extends BukkitTaskType {
+public final class SuperiorSkyblockWorthTaskType extends BukkitTaskType {
 
     private final BukkitQuestsPlugin plugin;
 
-    public SuperiorSkyblockWorthType(BukkitQuestsPlugin plugin) {
+    public SuperiorSkyblockWorthTaskType(BukkitQuestsPlugin plugin) {
         super("superiorskyblock_worth", TaskUtils.TASK_ATTRIBUTION_STRING, "Reach a certain island worth for SuperiorSkyblock.");
         this.plugin = plugin;
 
