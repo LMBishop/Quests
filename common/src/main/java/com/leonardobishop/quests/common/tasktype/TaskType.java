@@ -3,7 +3,6 @@ package com.leonardobishop.quests.common.tasktype;
 import com.leonardobishop.quests.common.config.ConfigProblem;
 import com.leonardobishop.quests.common.quest.Quest;
 import com.leonardobishop.quests.common.quest.Task;
-import com.leonardobishop.quests.common.util.Modern;
 import org.jetbrains.annotations.Contract;
 import org.jetbrains.annotations.Unmodifiable;
 import org.jetbrains.annotations.UnmodifiableView;
@@ -23,7 +22,6 @@ import java.util.UUID;
  * of this type, allowing for efficient quest management without the need
  * to iterate through every single quest.
  */
-@Modern(type = Modern.Type.FULL)
 @NullMarked
 public abstract class TaskType {
 
