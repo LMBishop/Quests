@@ -1,6 +1,5 @@
 package com.leonardobishop.quests.common.quest;
 
-import com.leonardobishop.quests.common.util.Modern;
 import org.jetbrains.annotations.Contract;
 import org.jetbrains.annotations.UnmodifiableView;
 import org.jspecify.annotations.NullMarked;
@@ -11,7 +10,6 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.Objects;
 
-@Modern(type = Modern.Type.FULL)
 @NullMarked
 public final class Task {
 

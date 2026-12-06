@@ -2,7 +2,6 @@ package com.leonardobishop.quests.common.tasktype;
 
 import com.leonardobishop.quests.common.quest.Quest;
 import com.leonardobishop.quests.common.quest.Task;
-import com.leonardobishop.quests.common.util.Modern;
 import org.jetbrains.annotations.Contract;
 import org.jetbrains.annotations.Unmodifiable;
 import org.jetbrains.annotations.UnmodifiableView;
@@ -26,7 +25,6 @@ import java.util.function.Supplier;
  * Task types can only be registered when registrations are enabled, typically during the startup phase.
  * This ensures that quests are only registered to task types after all task types have been registered.
  */
-@Modern(type = Modern.Type.FULL)
 @NullMarked
 public abstract class TaskTypeManager {
 
